@@ -1,19 +1,20 @@
 # audio
 
-הקבצים עצמם לא נכללים בערכה (אי אפשר לייצר מוזיקה כאן). זו רשימת הקבצים שהמשחק מצפה להם:
+The files themselves are not included in the kit (music can't be generated here). These are the files the game expects:
 
-| קובץ | שימוש | הערות |
+| File | Use | Notes |
 |---|---|---|
-| `level-01.mp3` | מוזיקת רקע לשלב 1 | 128 BPM, ~60 שניות, loop |
-| `level-02.mp3` | מוזיקת רקע לשלב 2 | 140 BPM |
-| `level-03.mp3` | מוזיקת רקע לשלב 3 | 160 BPM |
-| `sfx-death.wav` | מוות | קצר, <0.4s |
-| `sfx-orb.wav` | נגיעה באורב | |
-| `sfx-pad.wav` | קפיצה מפד | |
-| `sfx-portal.wav` | מעבר פורטל | |
-| `sfx-coin.wav` | איסוף מטבע | |
-| `sfx-win.wav` | סיום שלב | |
-| `sfx-click.wav` | תפריטים | |
+| `level-01.mp3` | Background music for level 1 | 128 BPM, ~60 seconds, loop |
+| `level-02.mp3` | Background music for level 2 | 140 BPM |
+| `level-03.mp3` | Background music for level 3 | 160 BPM |
+| `sfx-death.wav` | Death | Short, <0.4s |
+| `sfx-orb.wav` | Touching an orb | |
+| `sfx-pad.wav` | Jumping off a pad | |
+| `sfx-portal.wav` | Passing through a portal | |
+| `sfx-coin.wav` | Collecting a coin | |
+| `sfx-win.wav` | Finishing a level | |
+| `sfx-click.wav` | Menus | |
 
-מקורות חינמיים (CC0 / רישיון חופשי): freesound.org, pixabay.com/music, incompetech.com, opengameart.org.
-חשוב: המשחק חייב לעבוד גם בלי קבצי האודיו — אם טעינה נכשלת, להמשיך בשקט בלי שגיאה.
+Free sources (CC0 / free license): freesound.org, pixabay.com/music, incompetech.com, opengameart.org.
+
+Important: the game must also work without the audio files. If loading fails, continue silently without an error.
